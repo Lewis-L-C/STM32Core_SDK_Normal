@@ -1,0 +1,54 @@
+# ===== Keil 生成文件 =====
+Objects/
+Listings/
+MDK/Obj/
+MDK/List/
+*.o
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.crf
+*.htm
+*.sct
+*.d
+*.dep
+*.bak
+*.__i
+*.tra
+*.srec
+
+# Keil 生成的 bin/hex 输出目录
+MDK/output/
+
+# ===== Keil 配置缓存 =====
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvoptx
+
+# ===== 调试配置 =====
+DebugConfig/
+JLinkLog.txt
+
+# ===== 编译器中间文件 =====
+*.plg
+*.rpt
+*.tmp
+*.iex
+*.mpf
+*.mpj
+*.omf
+*.ddk
+*.edk
+*.build_log.htm
+
+# ===== 系统 / 编辑器 =====
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
